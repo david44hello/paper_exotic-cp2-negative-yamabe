@@ -53,13 +53,21 @@
 
 \begin{center}
 \vspace{-1.2\baselineskip}
-\footnotesize First version: December 13, 2026. This version: December 13, 2026.
+\footnotesize $\vphantom{1}$First version: December 13, 2026.\footnotemark[1]\quad This version: December 17, 2026.
 \end{center}
 \vspace{0.25\baselineskip}
 
 \begin{abstract}
-Building on the Airy nonabelian monopole theory of~\cite{OAI-D, OAI-E}, we prove that $\mathbb{CP}^2$, $2\mathbb{CP}^2$, and $3\mathbb{CP}^2$ each admit infinitely many pairwise nondiffeomorphic unmarked exotic smoothings---extending to connected sums with odd-order spun lens spaces $B_n$ and $H_g = \#^g(S^1 \times S^3)$---with strictly negative smooth Yamabe invariant (addressing Kirby's list, \emph{K3}~\cite{Kir97, BKR26}, and Rosenberg~\cite{Ros07}). On $M_k = k\overline{\mathbb{CP}}^2$ ($k \in \{1, 2, 3\}$), coupling to $\widehat{K} = (\mathrm{Spin}(4) \times \mathrm{SU}(2)^4)/\langle(-1; -1, -1, -1, +1)\rangle$ with triple twist $w_2(P_A) = w_2(P_B) = w_2(P_C) = w_2(TX)$, $w_2(P_D) = 0$ keeps index zero, eliminates marked stabilizers, and gives bare $\overline{\mathbb{CP}}^2$ moduli space $(S^2)^3$ with Euler count $\pm 6$. Connected-sum polynomiality and orientation-sign squaring establish all-pairs unmarked nondiffeomorphism and uniform bounds $\mathcal{Y} \le -4\pi\sqrt{8 - 2k} < 0$ for $m = 1$ and all sufficiently large $m$, giving non-spin definite counterexamples to Rosenberg's conjecture (unconditionally for $k = 2, 3$, and in the small-perturbation chamber for $k = 1$).
+Building on the Airy nonabelian monopole theory of~\cite{OAI-D, OAI-E}, we prove that $\mathbb{CP}^2$, $2\mathbb{CP}^2$, and $3\mathbb{CP}^2$ each admit infinitely many pairwise nondiffeomorphic unmarked exotic smoothings---extending to connected sums with odd-order spun lens spaces $B_n$ and $H_g = \#^g(S^1 \times S^3)$---with strictly negative smooth Yamabe invariant (addressing Kirby's list, \emph{K3}~\cite{Kir97, BKR26}, and Rosenberg~\cite{Ros07}). On $M_k = k\overline{\mathbb{CP}}^2$ ($k \in \{1, 2, 3\}$), coupling to $\widehat{K} = (\mathrm{Spin}(4) \times \mathrm{SU}(2)^4)/\langle(-1; -1, -1, -1, +1)\rangle$ with triple twist $w_2(P_A) = w_2(P_B) = w_2(P_C) = w_2(TX)$, $w_2(P_D) = 0$ keeps index zero, eliminates marked stabilizers, and gives bare $\overline{\mathbb{CP}}^2$ moduli space $(S^2)^3$ with Euler count $\pm 6$. Connected-sum polynomiality and orientation-sign squaring establish all-pairs unmarked nondiffeomorphism and uniform bounds $\mathcal{Y} \le -4\pi\sqrt{8 - 2k} < 0$ for $m = 1$ and all sufficiently large $m$, giving non-spin definite counterexamples to Rosenberg's conjecture (unconditionally for $k = 2, 3$, and in the small-perturbation chamber for $k = 1$). Elementary steps of the proofs are verified in Lean.\footnotemark[2]
 \end{abstract}
+\footnotetext[1]{Public chronology (all times UTC):
+\begin{list}{\textbullet}{\setlength{\leftmargin}{1.05em}\setlength{\labelwidth}{0.6em}\setlength{\labelsep}{0.45em}\setlength{\topsep}{0.5pt}\setlength{\partopsep}{0pt}\setlength{\itemsep}{0.2pt}\setlength{\parsep}{0pt}}
+\item 2026-12-13, 13:56:26 UTC --- v1 (GitHub, first public release): Full PDF and \LaTeX{} source posted publicly on GitHub (\url{https://github.com/david44hello/paper_exotic-cp2-negative-yamabe}).
+\item 2026-12-13, 14:02:19 UTC --- v1 (Zenodo / DataCite DOI): Registered \href{https://doi.org/10.5281/zenodo.25156377}{doi:10.5281/zenodo.25156377} (latest version at \href{https://doi.org/10.5281/zenodo.25156376}{doi:10.5281/zenodo.25156376}).
+\item 2026-12-13, 14:02:38 UTC --- v1 (Hexagon Math): Submitted as \href{https://hexagonmath.org/2612.01696v1}{hexagon:2612.01696v1} (published live at 15:30:24 UTC the same day).
+\item 2026-12-14, 00:58:22 UTC --- Lean 4 formalization (GitHub tag \texttt{v2.01}): Added verified Lean 4 formalization (\url{https://github.com/david44hello/paper_exotic-cp2-negative-yamabe/tree/v2.01/lean}).
+\end{list}}
+\footnotetext[2]{Elementary steps of the proofs in this paper are formalized in Lean~4 (zero custom axioms; checked with \texttt{lake comparator} using \texttt{nanoda 0.4.32}; Lean source: \url{https://github.com/david44hello/paper_exotic-cp2-negative-yamabe/tree/v2.01/lean}). Details: the compared theorem concerns an abstract scalar system modeled on (E1)--(E4) of Theorem~\ref{thm:poly} (nonzero seed, positive zero indices, comparison pairs closed under common shifts). It shows that passing every test built from at most $d$ zero and comparison conditions, each test with its own real values and comparing only squares, is equivalent to solving the whole system, for any prescribed signs, by one rational polynomial of degree at most $d$, and that the bound $d$ is sharp; with $d = 5L + 3$ this extends Steps~1 and~2 of the proof of Theorem~\ref{thm:poly}. A supporting library proves, from explicitly stated hypotheses where needed, the arithmetic behind Lemmas~\ref{lem:bundles}, \ref{lem:index}, \ref{lem:gauge-orient}, \ref{lem:orient-comp}, and~\ref{lem:fixed-sym}, Theorems~\ref{thm:marked-stab} and~\ref{thm:euler6}, Propositions~\ref{prop:bare-moduli}, \ref{prop:m01}, and~\ref{prop:fin-diff}, the rational extension in Theorem~\ref{thm:poly}, and the cutoff and conformal-profile estimates of Appendix~\ref{app:metric}. It derives the curvature bound of Theorem~\ref{thm:yamabe} from the integrated identities it takes as input, the invariance in Lemma~\ref{lem:yamabe-hg} from the two surgery inequalities, and the conclusions of Theorems~\ref{thm:main-cp2}--\ref{thm:hg} from explicit gauge-theoretic and smooth-family hypotheses, which are shown to be satisfiable. The gauge-theoretic constructions, the inputs from~\cite{OAI-D, OAI-E}, and the geometric nondiffeomorphism and Yamabe arguments remain outside the formalization.}
 
 \section{Introduction and main results}\label{sec:intro}
 
@@ -936,7 +944,7 @@ Since $\mathcal{Y}(N) \le 0 < \Lambda_{4, 1}$, the second inequality forces $\ma
 \end{proof}
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, steered by the author in a continuous critical dialogue, variously with Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result and claim in this paper and assumes full responsibility for its correctness.
+This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.
 
 {\raggedright\raggedbottom
 \begin{thebibliography}{99}

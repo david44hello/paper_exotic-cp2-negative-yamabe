@@ -1,24 +1,29 @@
 # CP², 2CP², and 3CP² Admit Infinitely Many Unmarked Exotic Smoothings with Negative Yamabe Invariant
 
 **Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v3` (First version: December 13, 2026; This version: December 20, 2026; registry link added; mathematics unchanged)  
-**Preprint:** [Zenodo (latest version): 10.5281/zenodo.25156376](https://doi.org/10.5281/zenodo.25156376) ([v3: 10.5281/zenodo.25452020](https://doi.org/10.5281/zenodo.25452020)) | [Hexagon 2612.01696](https://hexagonmath.org/2612.01696)
+**Version:** v4  
+**Permanent record:** https://mathpreprints.org/JDEAZ.XNFHA  
+**Preprint (Zenodo, v4):** https://doi.org/10.5281/zenodo.25452020  
+**Preprint (Zenodo, all versions):** https://doi.org/10.5281/zenodo.25156376  
+**Preprint (Hexagon):** https://hexagonmath.org/2612.01696
 
 ## Abstract
 
-Building on the Airy nonabelian monopole theory of OpenAI (December 2026), we prove that CP², 2CP², and 3CP² each admit infinitely many pairwise nondiffeomorphic unmarked exotic smoothings—extending to connected sums with odd-order spun lens spaces B_n and H_g = #^g(S¹ × S³)—with strictly negative smooth Yamabe invariant (addressing Kirby's list, K3, and Rosenberg's 2007 conjecture). On M_k = k(CP²-bar) (k in {1, 2, 3}), coupling to K-hat = (Spin(4) × SU(2)⁴)/<(-1; -1, -1, -1, +1)> with triple twist w₂(P_A) = w₂(P_B) = w₂(P_C) = w₂(TX), w₂(P_D) = 0 keeps index zero, eliminates marked stabilizers, and gives bare CP²-bar moduli space (S²)³ with Euler count ±6. Connected-sum polynomiality and orientation-sign squaring establish all-pairs unmarked nondiffeomorphism and uniform bounds Y <= -4π√(8 - 2k) < 0 for m = 1 and all sufficiently large m, giving non-spin definite counterexamples to Rosenberg's conjecture (unconditionally for k = 2, 3, and in the small-perturbation chamber for k = 1). Key deductions and supporting results are verified in Lean.
+Building on the Airy nonabelian monopole theory of OpenAI (December 2026), we prove that CP², 2CP², and 3CP² each admit infinitely many pairwise nondiffeomorphic unmarked exotic smoothings—extending to connected sums with odd-order spun lens spaces B_n and H_g = #^g(S¹ × S³)—with strictly negative smooth Yamabe invariant (addressing Kirby's list, K3, and Rosenberg's 2007 conjecture). On M_k = k(CP²-bar) (k in {1, 2, 3}), coupling to K-hat = (Spin(4) × SU(2)⁴)/<(-1; -1, -1, -1, +1)> with triple twist w₂(P_A) = w₂(P_B) = w₂(P_C) = w₂(TX), w₂(P_D) = 0 keeps index zero, eliminates marked stabilizers, and gives bare CP²-bar moduli space (S²)³ with Euler count ±6. Connected-sum polynomiality and orientation-sign squaring establish all-pairs unmarked nondiffeomorphism and uniform bounds Y <= -4π√(8 - 2k) < 0 for m = 1 and all sufficiently large m, giving non-spin definite counterexamples to Rosenberg's conjecture (unconditionally for k = 2, 3, and in the small-perturbation chamber for k = 1).
 
 ## Contents
 
-- `exotic_cp2_negative_yamabe_v3.pdf` — compiled preprint PDF (`v3`, 25 pages; MD5 `495562290a94aeebdaf27b7c90fb6184`).
-- `exotic_cp2_negative_yamabe_v3.tex` — standalone single-file LaTeX source (compiles cleanly with `pdflatex`; MD5 `967b16ce3647e4d5e76c7e1fe22d7345`).
+- `exotic_cp2_negative_yamabe_v4.pdf` — Preprint PDF (`v4`, 25 pages).
+- `exotic_cp2_negative_yamabe_v4.tex` — LaTeX source (single file, compiles with `pdflatex`).
 - `SHA256SUMS` — SHA-256 checksums for all tracked repository files.
 
 The first version (`v1.02`) remains available at tag `v1.02`.
 
-## Formal Verification Companion
+## Lean 4 Verification
 
-Only the sharp finite unsigned polynomial comparison theorem was checked locally with `lake comparator` using `nanoda 0.4.32` (zero custom axioms) and registered on Palomar at [`PALOMAR-2026-12-18-000024`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000024&version=1). Supporting arithmetic, algebraic, and conditional deduction steps are formalized separately in the tagged companion [`tree/v2.01/lean`](https://github.com/david44hello/paper_exotic-cp2-negative-yamabe/tree/v2.01/lean) (Apache-2.0).
+Lean 4 source: https://github.com/david44hello/paper_exotic-cp2-negative-yamabe/tree/v2.01/lean (checked with `lake comparator` using `nanoda` 0.4.32; registered on Palomar at https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000024&version=1 ). The one checked statement (a sharp finite test, up to signs, for a scalar model of the polynomial conditions in Theorem 6.3, with positive degree bound, nonzero rational seed, positive zero indices, and comparison pairs closed under common shifts, which extends Steps 1 and 2 of that proof) is proved unconditionally using only Lean's three standard axioms. Theorems 1.1–1.6, 4.2, 5.3, 6.3, and 6.4, Propositions 5.1, 5.2, 6.1, and 6.2, and Lemmas 2.1–2.3, 3.1, 3.2, 4.1, 6.6, and 6.7 are not formalized as stated.
+
+The Lean folder also holds a library of supporting statements outside this check, listed in `lean/CLAIM_MAP.tsv` at tag `v2.01`.
 
 ## Rights
 
